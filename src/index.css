@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 96%;
+    --foreground: 25 30% 15%;
+
+    --card: 39 40% 94%;
+    --card-foreground: 25 30% 15%;
+
+    --popover: 40 33% 96%;
+    --popover-foreground: 25 30% 15%;
+
+    --primary: 38 70% 50%;
+    --primary-foreground: 40 33% 98%;
+
+    --secondary: 210 30% 92%;
+    --secondary-foreground: 210 20% 30%;
+
+    --muted: 35 20% 90%;
+    --muted-foreground: 25 10% 50%;
+
+    --accent: 210 40% 88%;
+    --accent-foreground: 210 30% 25%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 25% 85%;
+    --input: 35 25% 85%;
+    --ring: 38 70% 50%;
+
+    --radius: 1rem;
+
+    --divine-gold: 38 70% 50%;
+    --divine-gold-light: 40 60% 75%;
+    --divine-gold-glow: 38 80% 60%;
+    --divine-cream: 40 33% 96%;
+    --divine-warm: 25 40% 92%;
+    --divine-sky: 210 40% 92%;
+    --divine-sky-deep: 210 35% 60%;
+
+    --chat-user: 38 50% 88%;
+    --chat-divine: 40 40% 97%;
+
+    --gradient-divine: linear-gradient(135deg, hsl(38 70% 50%), hsl(38 80% 60%));
+    --gradient-warm: linear-gradient(180deg, hsl(40 33% 96%), hsl(35 20% 90%));
+    --gradient-card: linear-gradient(135deg, hsl(39 40% 94%), hsl(40 33% 96%));
+
+    --shadow-soft: 0 4px 20px -4px hsl(38 70% 50% / 0.15);
+    --shadow-card: 0 2px 12px -2px hsl(25 30% 15% / 0.08);
+    --shadow-glow: 0 0 30px hsl(38 70% 50% / 0.2);
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Nunito', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .text-elder {
+    @apply text-lg leading-relaxed;
+  }
+  .text-elder-lg {
+    @apply text-xl leading-relaxed;
+  }
+  .gradient-divine {
+    background: var(--gradient-divine);
+  }
+  .shadow-divine {
+    box-shadow: var(--shadow-glow);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+}
